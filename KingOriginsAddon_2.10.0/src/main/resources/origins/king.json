@@ -1,0 +1,16 @@
+{
+  "name": "King",
+  "description": "Rule with power and grace, this class belongs to the One who stands on the top as the Strongest",
+  "icon": { "material": "NETHER_STAR" },
+  "powers": [
+    "king:kings_domain",
+    "king:dignity",
+    "king:immortal_king",
+    "king:lost_grace",
+    "king:tax",
+    "king:kings_feast",
+    "king:thrones_reach"
+  ],
+  "order": 10,
+  "impact": 3
+}

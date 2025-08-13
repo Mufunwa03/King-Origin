@@ -1,0 +1,6 @@
+{
+  "type": "origins:multiple",
+  "name": "King's Feast",
+  "description": "Golden food buffs last twice as long.",
+  "factory": "grim.king.abilities.KingsFeast"
+}

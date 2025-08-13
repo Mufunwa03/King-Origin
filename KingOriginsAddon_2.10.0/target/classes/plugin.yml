@@ -1,0 +1,14 @@
+name: King
+main: grim.king.KingPlugin
+version: 1.0.0
+api-version: 1.21
+depend:
+  - Origins-Reborn
+origins-addon: true
+commands:
+  setking:
+    description: Grant King origin to a player (admin)
+  removeking:
+    description: Remove King origin from a player (admin)
+  thronereach:
+    description: Teleport to throne room (King only)

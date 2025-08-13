@@ -1,0 +1,6 @@
+{
+  "type": "origins:multiple",
+  "name": "Immortal King",
+  "description": "Revive once per day with a totem effect.",
+  "factory": "grim.king.abilities.ImmortalKing"
+}

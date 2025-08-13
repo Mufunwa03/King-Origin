@@ -1,0 +1,6 @@
+{
+  "type": "origins:multiple",
+  "name": "King's Domain",
+  "description": "Gain strength and resistance based on nearby players.",
+  "factory": "grim.king.abilities.KingsDomain"
+}

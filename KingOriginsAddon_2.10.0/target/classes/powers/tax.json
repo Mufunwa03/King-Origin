@@ -1,0 +1,6 @@
+{
+  "type": "origins:multiple",
+  "name": "Tax",
+  "description": "Heal 50% of the damage you deal to others.",
+  "factory": "grim.king.abilities.Tax"
+}

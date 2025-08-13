@@ -1,0 +1,6 @@
+{
+  "type": "origins:multiple",
+  "name": "Throne's Reach",
+  "description": "Teleport to your throne room once per hour.",
+  "factory": "grim.king.abilities.ThronesReach"
+}

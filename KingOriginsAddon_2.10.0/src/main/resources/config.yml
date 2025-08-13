@@ -1,0 +1,14 @@
+# King addon config
+cooldowns:
+  immortal_ms: 86400000
+  thronereach: 3600000
+throne:
+  location: world,0,64,0,0,0
+king:
+  kings_domain:
+    radius: 20
+  lost_grace:
+    duration_seconds: 1200
+  kings_feast:
+    regen_seconds: 5
+    abs_seconds: 120

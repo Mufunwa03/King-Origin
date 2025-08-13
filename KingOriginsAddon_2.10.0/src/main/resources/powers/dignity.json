@@ -1,0 +1,6 @@
+{
+  "type": "origins:multiple",
+  "name": "Dignity",
+  "description": "Permanent Speed I, Night Vision, and +5 hearts.",
+  "factory": "grim.king.abilities.Dignity"
+}
